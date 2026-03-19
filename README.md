@@ -1,68 +1,109 @@
 # 💫 About Me
-Hey there! I'm Nimesh Basnet — a tech tinkerer, AI whisperer, and occasional bug wrangler.  
-I’ve shipped real-world projects and tackled production-like systems during my internship at **OpenQQuantify**, fine-tuning LLMs with the OpenAI API and building backend systems with Flask.  
-When I’m not debugging my life alongside my code, I’m building side projects, leveling up my dev setup (again), or exploring ways to make software that actually works in production.  
-Graduated in December 2025 with a Bachelor's in IT + Minor in Business Admin from **MSU Mankato**. Let’s build cool stuff 🚀
 
+System Administrator focused on Windows infrastructure, hybrid identity, and endpoint management.
+
+Experience supporting a 500+ user environment at Minnesota State University, Mankato, working with Active Directory, Microsoft 365, and domain-joined systems in an SLA-driven environment.
+
+Hands-on experience with:
+- Active Directory (users, groups, access control)
+- Microsoft 365 identity and authentication troubleshooting
+- Endpoint deployment across Windows, macOS, and iOS
+- Group Policy enforcement and domain management
+
+Outside of work, I design and build homelab environments simulating enterprise infrastructure, with a focus on hybrid identity, system administration, and troubleshooting real-world failures.
+
+Currently preparing for AZ-800 / AZ-801 (Windows Server Hybrid Administrator Associate).
 
 ---
 
 ## 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nimesh-basnet/)  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nimesh-basnet/)
 
 ---
 
-## 🧠 Production-Ready Projects
-Here’s the stuff that proves I ship products and don’t just tinker:
+## 🧠 Systems & Infrastructure Projects
 
-- 🧪 **Quantum Laboratories** – AI-powered quantum research tool built during my OpenQQuantify internship. Backend with Flask, LLM integrations with OpenAI API, and a production-ready workflow.  
-- 🧰 **Infracraft / Job Runner** – Flask-based job orchestration dashboard with live task previews, thread-safe background workers, and structured logging. Ships reliably, handles chaos, and looks pretty.  
-- 📊 **Job Tracker** – CLI & web app to track 100+ job applications securely, with SQLite database, hashed auth, and efficient CRUD operations.  
-- ☀️ **WeatherApp** – Responsive weather dashboard consuming third-party APIs, modular components, async fetching, and performance-optimized client-side logic.  
-- 🧟 **Dead Walk Defenders** – Unity FPS game with real-time state management, multiplayer mechanics, and spooky fun (because shipping games counts too).
+### 🔧 Hybrid Active Directory & Entra ID Lab (AZ-800)
+
+Designed and implemented a hybrid identity environment integrating on-prem Active Directory with Microsoft Entra ID.
+
+**Key Work:**
+- Built AD DS forest (corp.lab) with DNS, OU structure, GPOs, and delegation
+- Configured Azure AD Connect with Password Hash Sync and OU filtering
+- Synced users and groups to Microsoft Entra ID and validated authentication
+- Registered on-prem Domain Controller with Azure Arc
+- Managed infrastructure using Windows Admin Center
+
+**Troubleshooting Experience:**
+- Diagnosed DC promotion failures (SID conflicts, Kerberos time sync issues)
+- Resolved GPO application issues using gpresult and policy analysis
+- Worked through identity sync and UPN configuration challenges
+
+👉 Full project: https://github.com/Nimesh04/AZ-800-Lab
 
 ---
 
-## 💻 Tech Stack
-**Languages & Frameworks**  
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black)
+### 🧱 Active Directory Domain Infrastructure Lab
 
-**Databases**  
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+- Deployed multi-VM environment with Windows Server 2022 and domain-joined clients
+- Configured DNS, authentication, and domain join processes
+- Implemented 15+ Group Policy Objects for security and access control
+- Automated user provisioning with PowerShell scripts
+- Simulated account lockouts and performed domain recovery scenarios
 
-**Tools & Platforms**  
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+---
 
-**Libraries & Extras**  
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![bcrypt](https://img.shields.io/badge/bcrypt-6A676E?style=for-the-badge&logoColor=white)
+## ⚙️ Supporting Technical Projects
+
+### 🧰 InfraCraft (Job Execution Engine)
+
+- Built a Flask-based job execution system with concurrent task handling
+- Implemented thread-safe execution and timeout controls
+- Developed logging and monitoring dashboard for job visibility
+
+(This project supports backend/system thinking but is not the primary focus.)
+
+---
+
+## 💻 Technical Skills
+
+### Systems & Infrastructure
+- Windows Server 2022 (AD DS, DNS)
+- Active Directory (users, groups, GPOs, delegation)
+- Microsoft 365 / Entra ID
+- Endpoint deployment (Windows, macOS, iOS)
+- Virtualization (VMware, VirtualBox)
+
+### Identity & Access Management
+- User provisioning / deprovisioning
+- Access control and security groups
+- Password policies and account lockout
+- MFA and authentication troubleshooting
+
+### Tools & Automation
+- PowerShell (basic automation and scripting)
+- Event Viewer, gpresult, dcdiag
+- TeamDynamix (ticketing system)
+
+### Additional
+- Python, Flask (supporting backend knowledge)
+- SQL (basic database interaction)
 
 ---
 
 ## 📊 GitHub Stats
+
 ![](https://github-readme-stats.vercel.app/api?username=Nimesh04&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)  
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Nimesh04&theme=tokyonight&hide_border=true)  
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nimesh04&theme=tokyonight&hide_border=true&layout=compact)
 
 ---
 
-## ✍️  Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
+## ✍️ Notes
 
+Focused on building practical systems administration skills through hands-on labs and real-world troubleshooting scenarios.
 
-### 👋 ![](https://komarev.com/ghpvc/?username=Nimesh04&color=268f77&label=Hey!!!+Visitor)
+---
 
+### 👋 ![](https://komarev.com/ghpvc/?username=Nimesh04&color=268f77&label=Visitors)
