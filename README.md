@@ -19,6 +19,8 @@ Currently studying for **AZ-104 (Microsoft Azure Administrator)**. Passed AZ-900
 
 Hands-on Azure labs built alongside my AZ-104 (Microsoft Azure Administrator) preparation, covering identity, networking, storage, compute, and monitoring.
 
+👉 [View Repository](https://github.com/Nimesh04/AZ-104-Lab)
+
 ---
 
 ### 🏛️ Project Olympus — Self-Hosted Proxmox Infrastructure
