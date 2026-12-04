@@ -26,7 +26,8 @@ Hands-on Azure labs built alongside my AZ-104 (Microsoft Azure Administrator) pr
 
 Production-style homelab on Proxmox VE with 7 LXC containers across a segmented network. Services are named after the Greek pantheon (Athena for Pi-hole, Hermes for N8N, Argus for Uptime Kuma, Cerberus for Nginx Proxy Manager, Hephaestus for Portainer).
 
-![Project Olympus architecture](olympus-architecture.svg)
+<img width="896" height="618" alt="image" src="https://github.com/user-attachments/assets/bdfb3198-d43b-465b-8f93-7a09a20549c1" />
+
 
 **Infrastructure Stack:**
 - **Cluster** — Two-node Proxmox cluster (`homelab`: ThinkPad X1 Carbon; `Hyperion`: Dell T5810, 64GB) with a third vote from a `corosync-qnetd` QDevice on a separate machine to keep quorum
